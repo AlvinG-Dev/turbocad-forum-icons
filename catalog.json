@@ -1,0 +1,2165 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-03",
+  "sections": [
+    "User Interface",
+    "Drawing Aids",
+    "Inserting 2D Objects",
+    "Selecting and Transforming Objects",
+    "Editing and Modifying 2D Objects",
+    "Annotation",
+    "Working in 3D",
+    "Creating 3D Objects",
+    "Editing in 3D",
+    "Architecture Tools",
+    "Database Tables and Reports",
+    "Groups Blocks and the Library",
+    "Manipulating the Display",
+    "Paper Space and Printing",
+    "Rendering"
+  ],
+  "items": [
+    {
+      "section": "User Interface",
+      "name": "Blocks Palette (Tools/Palettes/Block)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/470.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/470.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Blocks%20Palette"
+    },
+    {
+      "section": "User Interface",
+      "name": "Calculator Palette – Variables Palette",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2-12-palettes-img0009.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Calculator%20Palette%20%E2%80%93%20Variables%20Palette"
+    },
+    {
+      "section": "User Interface",
+      "name": "Environments Palette (Tools/Palettes/Environments)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/533.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/533.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Environments%20Palette"
+    },
+    {
+      "section": "User Interface",
+      "name": "Luminances Palette (Tools/Palettes/Luminances)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/536.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/536.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Luminances%20Palette"
+    },
+    {
+      "section": "User Interface",
+      "name": "Materials Palette (Tools/Palettes/Materials)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/540.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/540.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Materials%20Palette"
+    },
+    {
+      "section": "User Interface",
+      "name": "Measurement Info (Tools/Palettes/Measurment Info)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/542.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/542.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Measurement%20Info"
+    },
+    {
+      "section": "User Interface",
+      "name": "Parametric Part Script Editor Palette (Tools/Palettes/Parametric Part Script Editor)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/544.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/544.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Parametric%20Part%20Script%20Editor%20Palette"
+    },
+    {
+      "section": "User Interface",
+      "name": "Selection Info (Tools/Palettes/Selection Info)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/546.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/546.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Selection%20Info"
+    },
+    {
+      "section": "User Interface",
+      "name": "Style Manager (Tools/Palettes/Style Manager)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/550.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/550.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Style%20Manager"
+    },
+    {
+      "section": "User Interface",
+      "name": "Tools Palette (Tools/Palettes/Tools)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/553.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/553.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Tools%20Palette"
+    },
+    {
+      "section": "User Interface",
+      "name": "Undo Manager Palette (Tools/Palettes/Undo Manager Palette)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2022-03-19_16-45-37.jpg",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2022-03-19_16-45-37.jpg",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/user-interface/palettes/#:~:text=Undo%20Manager%20Palette"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Angular Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/598.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/598.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Angular%20Line"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Horizontal Line, Vertical Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/601.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/601.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Horizontal%20Line%2C%20Vertical%20Line"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Horizontal Line, Vertical Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3-1-construction-geometry-img0011.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3-1-construction-geometry-img0011.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Horizontal%20Line%2C%20Vertical%20Line"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Parallel",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/604.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/604.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Parallel"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Perpendicular",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/607.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/607.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Perpendicular"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Center and Point Circle",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/610.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/610.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Center%20and%20Point%20Circle"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Double Point Circle",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/613.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/613.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Double%20Point%20Circle"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Triple Point Circle",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/616.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/616.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Triple%20Point%20Circle"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Perpendicular by Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/620.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/620.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Perpendicular%20by%20Line"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Construction-Bisection",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/624.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/624.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Construction-Bisection"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Angular Ray (Draw/Angular Ray)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/633.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/633.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Angular%20Ray"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Horizontal Line, Vertical Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3-1-construction-geometry-img0044.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3-1-construction-geometry-img0044.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Horizontal%20Line%2C%20Vertical%20Line"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Horizontal Line, Vertical Line (Draw/Construction/Horizontal Line, Draw/Construction/Vertical Line)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/636.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/636.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/construction-geometry/#:~:text=Horizontal%20Line%2C%20Vertical%20Line"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Create Surface from Profile (Modify/Modify 3D Objects/Create Surface/From Profile)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-15-surface-and-solid-conversion-operations-img0022.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/10-15-surface-and-solid-conversion-operations-img0022.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/coordinate-system/#:~:text=Create%20Surface%20from%20Profile"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Absolute Coordinates",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3-2-coordinate-systems-img0004.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3-2-coordinate-systems-img0004.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/coordinate-system/#:~:text=Absolute%20Coordinates"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Polar Coordinates (Modes/Coord System/Polar Coords)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3-2-coordinate-systems-img0008.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3-2-coordinate-systems-img0008.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/coordinate-system/#:~:text=Polar%20Coordinates"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Relative Coordinates (Modes/Coord System/Relative Coords)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3-2-coordinate-systems-img0011.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3-2-coordinate-systems-img0011.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/coordinate-system/#:~:text=Relative%20Coordinates"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Relocate Origin (Modes/Coord System/Relocate Origin)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3-2-coordinate-systems-img0016.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3-2-coordinate-systems-img0016.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/coordinate-system/#:~:text=Relocate%20Origin"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Other Controls",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/701.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Other%20Controls"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Show & Compare buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/707.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Show%20%26%20Compare%20buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Show & Compare buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/708.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Show%20%26%20Compare%20buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Show & Compare buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/709.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Show%20%26%20Compare%20buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Show & Compare buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/710.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Show%20%26%20Compare%20buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Zoom Buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/713.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Zoom%20Buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Zoom Buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/714.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Zoom%20Buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Zoom Buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/715.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Zoom%20Buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Zoom Buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/716.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Zoom%20Buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Zoom Buttons",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/717.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/drawing-compare/#:~:text=Zoom%20Buttons"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Displaying and Manipulating the Grid",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/723.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/grid/#:~:text=Displaying%20and%20Manipulating%20the%20Grid"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Displaying and Manipulating the Grid",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/724.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/grid/#:~:text=Displaying%20and%20Manipulating%20the%20Grid"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Displaying and Manipulating the Grid",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/726.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/grid/#:~:text=Displaying%20and%20Manipulating%20the%20Grid"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Displaying and Manipulating the Grid",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/728.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/grid/#:~:text=Displaying%20and%20Manipulating%20the%20Grid"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Displaying and Manipulating the Grid",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/729.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/grid/#:~:text=Displaying%20and%20Manipulating%20the%20Grid"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Hatch Pattern Creator",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/734.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/hatch-pattern-creator/"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Magnetic Point (Modes/Snaps/Show Magnetic Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/795.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/795.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Magnetic%20Point"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Apparent Intersection Snap (Modes/Snaps/Apparent Intersection)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/801.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/801.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Apparent%20Intersection%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Center of Extents Snap (Modes/Snaps/Centre of Extents)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/807.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/807.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Center%20of%20Extents%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Center Snap (Modes/Snaps/Centre)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/810.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/810.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Center%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Divide Point Snap (Modes/Snaps/Divide Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/813.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/813.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Divide%20Point%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Extended Ortho Snap (Modes/Snaps/Extended Ortho)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/818.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/818.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Extended%20Ortho%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Grid Snap (Modes/Snaps/Grid)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/823.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/823.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Grid%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Intersection Snap (Modes/Snaps/Intersection)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/825.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/825.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Intersection%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Middle Point Snap (Modes/Snaps/Middle Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/874.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/874.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Middle%20Point%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Nearest on Facet Snap (Modes/Snaps/Nearest On Facet)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/832.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/832.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Nearest%20on%20Facet%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Nearest on Graphic Snap (Modes/Snaps/Nearest On Graphic)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/834.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/834.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Nearest%20on%20Graphic%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Nearest on Graphic Snap (Modes/Snaps/No Snap)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/836.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/836.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Nearest%20on%20Graphic%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Opposite (Mirror Point) Snap (Modes/Snaps/Opposite)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/838.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/838.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Opposite%20(Mirror%20Point)%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Ortho Snap (Modes/Snaps/Ortho)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/844.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/844.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Ortho%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Projection Snap (Modes/Snaps/Projection)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/846.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/846.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Projection%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Quadrant Point Snap (Modes/Snaps/Quadrant Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/853.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/853.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Quadrant%20Point%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Show Magnetic Point (Modes/Snaps/Show Magnetic Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/856.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/856.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Show%20Magnetic%20Point"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Tangent Snap (Modes/Snaps/Tangent)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/858.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/858.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Tangent%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Vertex Snap (Modes/Snaps/Vertex)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/861.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/861.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Vertex%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Workplane Intersections Snap (Modes/Snaps/Use Workplane Intersections)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/864.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/864.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Workplane%20Intersections%20Snap"
+    },
+    {
+      "section": "Drawing Aids",
+      "name": "Mid 2 Points Snap (Modes/Mid 2 Points Snap)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/868.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/868.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/drawing-aids/snaps/#:~:text=Mid%202%20Points%20Snap"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Points Along Path",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/pointsalongpath.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/point/#:~:text=Points%20Along%20Path"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Irregular Polygon (Draw/Irregular Polygon)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a67.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a67.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Irregular%20Polygon"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Minimal Distance (Draw/Line/Minimal Distance)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a69.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a69.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Minimal%20Distance"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Parallel (Draw/Line/Parallel)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a70.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a70.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Parallel"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Perpendicular (Draw/Line/Perpendicular)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a71.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a71.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Perpendicular"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Polygon (Draw/Polygon)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a72.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a72.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Polygon"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Rectangle (Draw/Rectangle)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a85.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a85.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Rectangle"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Rotated Rectangle (Draw/Rotated Rectangle)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a74.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a74.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Rotated%20Rectangle"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Single Line (Draw/Single)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a80.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a80.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Single%20Line"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Best Fit Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a81.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/a81.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Best%20Fit%20Line"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Tangent Arc Point (Draw/Line/Tangent Arc Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a45.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Tangent%20Arc%20Point"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Tangent from Arc (Draw/Line/Tangent from Arc or Curve)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/a50.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/line/#:~:text=Tangent%20from%20Arc"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle – Center and Point (Draw/Circle/Center and Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c119.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c119.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle%20%E2%80%93%20Center%20and%20Point"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle-Concentric (Draw/Circle/Concentric)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c9.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c9.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle-Concentric"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle-Double Point (Draw/Circle/Double Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c14.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c14.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle-Double%20Point"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle-Tangent to 3 Arcs (Draw/Circle/Tangent to 3 Arcs)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c18.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c18.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle-Tangent%20to%203%20Arcs"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle-Tangent to Arc (Draw/Circle/Tangent to Arc or Curve)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c23.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c23.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle-Tangent%20to%20Arc"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle-Tangent to Entities (Draw/Circle/Tangent to Entities)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c28.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c28.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle-Tangent%20to%20Entities"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle-Tangent to Line (Draw/Circle/Tangent to Line)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c38.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c38.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle-Tangent%20to%20Line"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Circle-Triple Point (Draw/Circle/Triple Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c43.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c43.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Circle-Triple%20Point"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Best Fit Circle",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c48.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c48.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Best%20Fit%20Circle"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Ellipse (Draw/Ellipse/Ellipse)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c52.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c52.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Ellipse"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Ellipse Fixed Ratio (Draw/Ellipse/Ellipse Fixed Ratio)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c55.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c55.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Ellipse%20Fixed%20Ratio"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Rotated Ellipse (Draw/Ellipse/Rotated Ellipse)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c58.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/c58.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Rotated%20Ellipse"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Ellipse_Axis, End",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/c90.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/circle-ellipse/#:~:text=Ellipse_Axis%2C%20End"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Center and Radius (Draw/Arc/Center and Radius)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2153.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2153.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Center%20and%20Radius"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Concentric (Draw/Arc/Concentric)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2158.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2158.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Concentric"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Double Point (Draw/Arc/Double Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2164.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2164.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Double%20Point"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Elliptical (Draw/Ellipse/Elliptical Arc)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2171.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2171.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Elliptical"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Elliptical Fixed Ratio (Draw/Ellipse/Elliptical Fixed Ratio Arc)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2176.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2176.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Elliptical%20Fixed%20Ratio"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Rotated Elliptical (Draw/Ellipse/Rotated Elliptical Arc)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2181.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2181.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Rotated%20Elliptical"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Start, End, Included (Draw/Arc/Start / End / Included)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2187.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2187.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Start%2C%20End%2C%20Included"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Start, Included, End (Draw/Arc/Start / Included / End)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2192.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Start%2C%20Included%2C%20End"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Tangent to 2 Entities (Draw/Arc/Tangent to 2 Entities)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2197.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2197.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Tangent%20to%202%20Entities"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Tangent to 3 Arcs (Draw/Arc/Tangent to 3 Arcs)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2209.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2209.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Tangent%20to%203%20Arcs"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Tangent to Arc (Draw/Arc/Tangent to Arc or Curve)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2216.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2216.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Tangent%20to%20Arc"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Tangent to Entities (Draw/Arc/Tangent to Entities)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2223.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2223.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Tangent%20to%20Entities"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Arc-Tangent to Line (Draw/Arc/Tangent to Line)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2234.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2234.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/arc/#:~:text=Arc-Tangent%20to%20Line"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Revision Cloud (Draw/Curve/Revision Cloud)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/d36.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/d36.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/curves/#:~:text=Revision%20Cloud"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Sketch (Draw/Curve/Sketch)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/d41.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/d41.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/curves/#:~:text=Sketch"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Spline – By Control Points (Draw/Curve/Spline By Control Points)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/d46.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/d46.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/curves/#:~:text=Spline%20%E2%80%93%20By%20Control%20Points"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Spline – By Fit Points (Draw/Curve/Spline by Fit Points)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/d48.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/d48.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/curves/#:~:text=Spline%20%E2%80%93%20By%20Fit%20Points"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Bezier (Draw/Curve/Bezier)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/d50.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/d50.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/curves/#:~:text=Bezier"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Irregular Polygon (Draw/Double Line/Irregular Polygon)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2002.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2002.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Irregular%20Polygon"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Parallel (Draw/Double Line/Parallel)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2005.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2005.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Parallel"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Perpendicular (Draw/Double Line/Perpendicular)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2008.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2008.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Perpendicular"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Polygon (Draw/Double Line/Polygon)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2011.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2011.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Polygon"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Polyline (Draw/Double Line/Polyline)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2014.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2014.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Polyline"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Rectangle (Draw/Double Line/Rectangle)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2020.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2020.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Rectangle"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Rotated Rectangle (Draw/Double Line/Rotated Rectangle)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2022.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2022.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Rotated%20Rectangle"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Double Line-Single Line (Draw/Single Double Line)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2026.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2026.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/double-line/#:~:text=Double%20Line-Single%20Line"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Irregular Polygon (Draw/Multi Line/Irregular Polygon)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2116.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2116.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Irregular%20Polygon"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Parallel (Draw/Multi Line/Parallel)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2119.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2119.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Parallel"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Perpendicular (Draw/Multi Line/Perpendicular)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2122.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2122.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Perpendicular"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Polygon (Draw/Multi Line/Polygon)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2125.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2125.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Polygon"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Polyline (Draw/Multi Line/Polyline)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2128.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2128.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Polyline"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Rectangle (Draw/Multi Line/Rectangle)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2142.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2142.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Rectangle"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Rotated Rectangle (Draw/Multi Line/Rotated Rectangle)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2145.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2145.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Rotated%20Rectangle"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Multi Line-Single Line (Draw/Single Multi Line)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2148.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2148.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/multi-line/#:~:text=Multi%20Line-Single%20Line"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Inserting a File (Insert/File)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2058.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2058.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/inserting-objects-from-other-files/#:~:text=Inserting%20a%20File"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Inserting an OLE Object",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2078.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/inserting-objects-from-other-files/#:~:text=Inserting%20an%20OLE%20Object"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Inserting a Picture",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2065.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/inserting-objects-from-other-files/#:~:text=Inserting%20a%20Picture"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Inserting a Picture from a File (Insert/Picture/From File)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2080.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2080.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/inserting-objects-from-other-files/#:~:text=Inserting%20a%20Picture%20from%20a%20File"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Inserting a Picture from a File",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2069.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/inserting-objects-from-other-files/#:~:text=Inserting%20a%20Picture%20from%20a%20File"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Inserting a Picture from a List of Images (Insert/Picture/As Object)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2070.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2070.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/inserting-objects-from-other-files/#:~:text=Inserting%20a%20Picture%20from%20a%20List%20of%20Images"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Inserting a Picture from a List of Images",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2072.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/inserting-objects-from-other-files/#:~:text=Inserting%20a%20Picture%20from%20a%20List%20of%20Images"
+    },
+    {
+      "section": "Inserting 2D Objects",
+      "name": "Hyperlinks (Insert/Hyperlink)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2049.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2049.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/inserting-2d-objects/hyperlinks/"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Array Copy (Modify/Array/Array)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3003.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3003.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/copying-objects/#:~:text=Array%20Copy"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Copy In Place",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3009.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3009.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/copying-objects/#:~:text=Copy%20In%20Place"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Fit Array Copy (Modify/Array/Fit Array)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3009.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3009.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/copying-objects/#:~:text=Fit%20Array%20Copy"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Fit Linear Copy (Modify/Array/Fit Linear)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3014.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3014.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/copying-objects/#:~:text=Fit%20Linear%20Copy"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Fit Radial Copy (Modify/Array/Fit Radial)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3020.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3020.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/copying-objects/#:~:text=Fit%20Radial%20Copy"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Radial Copy (Modify/Array/Radial)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3061.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3061.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/copying-objects/#:~:text=Radial%20Copy"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Vector Copy (Modify/Copy/Vector)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3066.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3066.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/copying-objects/#:~:text=Vector%20Copy"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Isolate and Hide Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3072.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/isolate-and-hide-objects/"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Isolate Objects (Edit/Isolate Objects)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3073.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3073.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/isolate-and-hide-objects/#:~:text=Isolate%20Objects"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "End Isolation (Edit/End Isolation)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/5-3-isolate-and-hide-objects-img0005.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/5-3-isolate-and-hide-objects-img0005.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/isolate-and-hide-objects/#:~:text=End%20Isolation"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Hide Object (Edit/Hide Objects)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3077.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3077.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/isolate-and-hide-objects/#:~:text=Hide%20Object"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Inverse Isolation (Edit/Inverse Isolation)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2023-04-06_17-29-05.jpg",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2023-04-06_17-29-05.jpg",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/isolate-and-hide-objects/#:~:text=Inverse%20Isolation"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Generic (Modify/Transform/Generic)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3088.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3088.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Generic"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Move (Modify/Transform/Move)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3093.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3093.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Move"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Rotate (Modify/Transform/Rotate)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3100.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3100.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Rotate"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Scale (Modify/Transform/Scale)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3109.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3109.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Scale"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Transform Recorder",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3121.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3121.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Transform%20Recorder"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Transform Recorder",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3123.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Transform%20Recorder"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Transform Recorder",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3125.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Transform%20Recorder"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Transform Recorder",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3127.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Transform%20Recorder"
+    },
+    {
+      "section": "Selecting and Transforming Objects",
+      "name": "Scale by Two Points (Modify/Transform/Scale by two Points)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3130.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3130.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/selecting-and-transforming-objects/transforming/#:~:text=Scale%20by%20Two%20Points"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "2D Add (Modify/2D Boolean Operations/2D Add)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3366.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3366.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/2d-boolean-operations/#:~:text=2D%20Add"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "2D Intersect (Modify/2D Boolean Operations/2D Intersect)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3372.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3372.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/2d-boolean-operations/#:~:text=2D%20Intersect"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "2D Subtract (Modify/2D Boolean Operations/2D Subtract)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3378.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3378.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/2d-boolean-operations/#:~:text=2D%20Subtract"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Detail Section",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/6-3-detail-section-img0001.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/6-3-detail-section-img0001.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/detail-section/"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Edit Tool",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3588.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3588.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/edit-tool/"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Edit Tool",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3592.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3592.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/edit-tool/"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Aligning Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3702.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/formatting-objects/#:~:text=Aligning%20Objects"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Aligning Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3704.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/formatting-objects/#:~:text=Aligning%20Objects"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Distributing Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3709.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3709.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/formatting-objects/#:~:text=Distributing%20Objects"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Distributing Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3711.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3711.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/formatting-objects/#:~:text=Distributing%20Objects"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Section Properties",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3753.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3753.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Section%20Properties"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Coordinates of a Point",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3757.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Coordinates%20of%20a%20Point"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Curve Length",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3760.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3760.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Curve%20Length"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Measuring Angles",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3764.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Measuring%20Angles"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Measuring Area",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3774.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3774.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Measuring%20Area"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Measuring Distance",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3783.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3783.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Measuring%20Distance"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Measuring Surface Area",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3800.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3800.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Measuring%20Surface%20Area"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Measuring Volume",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3804.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3804.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Measuring%20Volume"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Mass Properties",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3807.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3807.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/measuring/#:~:text=Mass%20Properties"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Fillet",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3848.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3848.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#fillet"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Chamfer",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3831.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#chamfer"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Chamfer",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3835.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#chamfer"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Chamfer",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3839.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#chamfer"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Meet 2 Lines",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3876.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3876.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#meet-2-lines"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Join Polyline",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3865.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3865.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#join-polyline"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Chain Polyline",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3818.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3818.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#chain-polyline"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Arc Complement",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3814.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3814.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#arc-complement"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Blend Curves",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2024-03-19_16-23-35.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#blend-curves"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Line Length",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3871.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3871.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/fillet-chamfer-meet-and-join/#line-length"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Trim",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3912.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3912.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#trim"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Object Trim",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3892.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3892.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#object-trim"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Trim by Entity",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3947.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3947.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#trim-by-entity"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Split",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3926.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3926.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#split"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Shrink-Extend Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3881.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3881.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#shrink-extend-line"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Multi Shrink-Extend Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3887.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3887.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#multi-shrink-extend-line"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Stretch (Modify/Stretch)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3957.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3957.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#stretch"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Power Stretch:",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3961.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3961.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/trim-split-shrink-extend-and-stretch/#power-stretch"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Intersect 2 Double Lines",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3861.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3861.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/double-lines-and-conversions/#intersect-2-double-lines"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "T-Meet 2 Double Lines",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3963.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3963.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/double-lines-and-conversions/#t-meet-2-double-lines"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "To Bezier",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3980.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3980.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/double-lines-and-conversions/#to-bezier"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Thick Profile",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3969.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3969.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/modifying-geometry/double-lines-and-conversions/#thick-profile"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "2D Edit Mode",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3392.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3392.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/2d-edit-mode/"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Basic Shapes (Tools/FlowChart/Basic Shapes)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2024-03-18_19-04-53.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/flow-chart/#:~:text=Basic%20Shapes"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Connector (Tools/FlowChart/Connector)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2024-03-18_19-20-09.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/flow-chart/#:~:text=Connector"
+    },
+    {
+      "section": "Editing and Modifying 2D Objects",
+      "name": "Attached Text (Tools/FlowChart/Connector)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2024-03-18_19-20-0911.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-and-modifying-2d-objects/flow-chart/#:~:text=Attached%20Text"
+    },
+    {
+      "section": "Annotation",
+      "name": "Multi-Text",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-2-multi-text-img0011.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-2-multi-text-img0011.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/multi-text/"
+    },
+    {
+      "section": "Annotation",
+      "name": "Multi-Text",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-2-multi-text-img0017.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-2-multi-text-img0017.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/multi-text/"
+    },
+    {
+      "section": "Annotation",
+      "name": "Text-Numbering (Draw/Text/Text Numbering)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/text-numbering-2020-04-22-1.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/text-numbering-2020-04-22-1.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/text-numbering/"
+    },
+    {
+      "section": "Annotation",
+      "name": "Smart Dimensions (Dimension/Smart)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-3-dimensions-img0090.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-3-dimensions-img0090.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/dimensions/creating-dimensions/#:~:text=Smart%20Dimensions"
+    },
+    {
+      "section": "Annotation",
+      "name": "Smart Dimensions",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-3-dimensions-img0104.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/dimensions/creating-dimensions/#:~:text=Smart%20Dimensions"
+    },
+    {
+      "section": "Annotation",
+      "name": "Quick Dimensions (Dimension/Quick)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-3-dimensions-img0071.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-3-dimensions-img0071.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/dimensions/dimension-properties-and-styles/#:~:text=Quick%20Dimensions"
+    },
+    {
+      "section": "Annotation",
+      "name": "Automatic Callouts",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2023-04-10_18-39-11.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2023-04-10_18-39-11.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/dimensions/dimension-formatting-codes-and-viewports/#:~:text=Automatic%20Callouts"
+    },
+    {
+      "section": "Annotation",
+      "name": "Hatch (Draw/Hatches/Create Hatch)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-5-hatching-img0006.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-5-hatching-img0006.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/hatching/#:~:text=Hatch"
+    },
+    {
+      "section": "Annotation",
+      "name": "Path Hatching (Draw/Hatches/Path Hatching)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-5-hatching-img0010.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-5-hatching-img0010.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/hatching/#:~:text=Path%20Hatching"
+    },
+    {
+      "section": "Annotation",
+      "name": "Spelling tool:",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-11-spelling-tool-and-spell-options-img0003.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-11-spelling-tool-and-spell-options-img0003.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/spelling-tools/#:~:text=Spelling%20tool%3A"
+    },
+    {
+      "section": "Annotation",
+      "name": "Spelling tool:",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/7-11-spelling-tool-and-spell-options-img0007.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/7-11-spelling-tool-and-spell-options-img0007.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/spelling-tools/#:~:text=Spelling%20tool%3A"
+    },
+    {
+      "section": "Annotation",
+      "name": "Find and Replace Text",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2023-04-10_17-41-18.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/annotation/find-and-replace-text/"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Workplane by View (Tools/New UCS/By View)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0011.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0011.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Workplane%20by%20View"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Workplane by World (Tools/New UCS/By World)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0015.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0015.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Workplane%20by%20World"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Workplane by Entity (Tools/New UCS/By Entity)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0019.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0019.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Workplane%20by%20Entity"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Workplane by 3 Points (Tools/New UCS/By 3 Points)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0025.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0025.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Workplane%20by%203%20Points"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Workplane by Z axis (Tools/New UCS/By Z Axis)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0031.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0031.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Workplane%20by%20Z%20axis"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Workplane Origin (Tools/New UCS/Origin)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0037.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0037.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Workplane%20Origin"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Workplane by Facet (Tools/New UCS/By Facet)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0042.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0042.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Workplane%20by%20Facet"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Display Intersections with 3D Objects (View/Display/UCS/Show 3D Intersections)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0052.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0052.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Display%20Intersections%20with%203D%20Objects"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Editing the Workplane (Tools/New UCS/Edit)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0056.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0056.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Editing%20the%20Workplane"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Saving and Recalling WorkPlanes (Tools/New UCS/Named)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0066.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-2-workplanes-img0066.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Saving%20and%20Recalling%20WorkPlanes"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Saving and Recalling WorkPlanes",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-2-workplanes-img0072.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/workplanes/#:~:text=Saving%20and%20Recalling%20WorkPlanes"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Camera Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-4-examining-the-3d-model-img0006.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/examining-the-3d-model/#:~:text=Camera%20Objects"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Camera Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-4-examining-the-3d-model-img0007.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-4-examining-the-3d-model-img0007.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/examining-the-3d-model/#:~:text=Camera%20Objects"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Camera Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-4-examining-the-3d-model-img0008.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-4-examining-the-3d-model-img0008.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/examining-the-3d-model/#:~:text=Camera%20Objects"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "Camera Objects",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-4-examining-the-3d-model-img0010.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/examining-the-3d-model/#:~:text=Camera%20Objects"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "QuickTime Movies",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-4-examining-the-3d-model-img0016.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8-4-examining-the-3d-model-img0016.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/examining-the-3d-model/#:~:text=QuickTime%20Movies"
+    },
+    {
+      "section": "Working in 3D",
+      "name": "QuickTime Movies",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8-4-examining-the-3d-model-img0017.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/working-in-3d/examining-the-3d-model/#:~:text=QuickTime%20Movies"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Box (Draw/3D Object/3D Primitives/Box)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8003.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8003.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Box"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Cone (Draw/3D Object/3D Primitives/Cone)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8008.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8008.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Cone"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Cylinder (Draw/3D Object/3D Primitives/Cylinder)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8025.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8025.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Cylinder"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Hemisphere (Draw/3D Object/3D Primitives/Hemisphere)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8033.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8033.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Hemisphere"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Polygonal Prism (Draw/3D Object/3D Primitives/Polygonal Prism)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8038.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8038.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Polygonal%20Prism"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Rotated Box (Draw/3D Object/3D Primitives/Rotated Box)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8046.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8046.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Rotated%20Box"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Sphere (Draw/3D Object/3D Primitives/Sphere)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8052.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8052.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Sphere"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Torus (Draw/3D Object/3D Primitives/Torus)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8058.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8058.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Torus"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Wedge (Draw/3D Object/3D Primitives/Wedge)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8066.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8066.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/standard-3d-objects/#:~:text=Wedge"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Prism",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8127.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8127.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/profile-objects-and-face-to-face-modification/extrude-prism-and-revolve/#prism"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "3D Mesh (Draw/3D Object/3D Mesh)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8266.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8266.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/3d-mesh/"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "3D Polyline (Draw/3D Object/3D Polyline)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8274.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8274.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/3d-polyline/"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "3D Spline by Fit Points",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8279.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/3d-spline-by-fit-points/"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "3D Spline by Control Points (Draw/3D Object/3D Spline/By Control Points)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8285.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8285.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/3d-spline-by-control-points/"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Intersection (Modify/Intersection)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8475.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8475.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/intersection-and-projection/#:~:text=Intersection"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Intersection",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2022-03-20_14-01-39.jpg",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2022-03-20_14-01-39.jpg",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/intersection-and-projection/#:~:text=Intersection"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Projection (Modify/Projection)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8479.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8479.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/intersection-and-projection/#:~:text=Projection"
+    },
+    {
+      "section": "Creating 3D Objects",
+      "name": "Covering",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/8501.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/8501.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/creating-3d-objects/covering/"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "3D Intersect",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-1-3d-boolean-operations-img0009.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/10-1-3d-boolean-operations-img0009.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/3d-boolean-operations/#:~:text=3D%20Intersect"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Slice by Facet",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-1-3d-boolean-operations-img0041.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/3d-boolean-operations/#:~:text=Slice%20by%20Facet"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Slice by Facet",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-1-3d-boolean-operations-img0042.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/3d-boolean-operations/#:~:text=Slice%20by%20Facet"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Assemble by 3 Points",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-2-assembling-img0004.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/10-2-assembling-img0004.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/assembling/#:~:text=Assemble%20by%203%20Points"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Assemble by Edge and Point",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-2-assembling-img0017.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/10-2-assembling-img0017.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/assembling/#:~:text=Assemble%20by%20Edge%20and%20Point"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "XClip",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-5-editing-3d-objects-using-selection-info-img0034.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/10-5-editing-3d-objects-using-selection-info-img0034.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/editing-3d-objects-using-si/#:~:text=XClip"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Deform to Point (Modify/Modify 3D Objects/Facet Editing/Deform to Point)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-6-facet-deform-img0002.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/10-6-facet-deform-img0002.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/facet-deform/#:~:text=Deform%20to%20Point"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Pressure Load (Modify/Modify 3D Objects/Facet Editing/Pressure Load)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/10-6-facet-deform-img0016.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/10-6-facet-deform-img0016.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/facet-deform/#:~:text=Pressure%20Load"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "3D Print Check Tool",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3d-print-check-2020-04-22.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/3d-print-check-2020-04-22.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/3d-print-check-tool/"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Generate Weight Report",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/measuring-2020-03-11-5.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/measuring-2020-03-11-5.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/generate-weight-report/"
+    },
+    {
+      "section": "Editing in 3D",
+      "name": "Clash Detection Tool",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2023-04-14_21-07-17.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2023-04-14_21-07-17.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/editing-in-3d/clash-detection-tool/"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Edit Opening Modifier (Architecture/Doors, Windows and Openings/Edit Opening Modifier)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-2-openings-img0002.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-2-openings-img0002.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/openings/#:~:text=Edit%20Opening%20Modifier"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Add Roof (Architecture/Roofs/Add Roof)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-4-roofs-img0003.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-4-roofs-img0003.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/roofs/#:~:text=Add%20Roof"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Add Roof by Walls (Architecture/Roofs/Add Roof by Walls)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-4-roofs-img0010.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-4-roofs-img0010.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/roofs/#:~:text=Add%20Roof%20by%20Walls"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Horizontal (Architecture/ Section/Elevation / Horizontal)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-5-section-elevation-img0002.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-5-section-elevation-img0002.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/section-elevation/#:~:text=Horizontal"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Section Line (Architecture/ Section/Elevation / Section Line)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-5-section-elevation-img0004.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-5-section-elevation-img0004.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/section-elevation/#:~:text=Section%20Line"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Vertical (Architecture/ Section/Elevation / Vertical)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-5-section-elevation-img0007.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-5-section-elevation-img0007.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/section-elevation/#:~:text=Vertical"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Schedule (Architecture/Schedule)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-6-schedule-img0001.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-6-schedule-img0001.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/schedule/"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Add Slab by Click (Architecture/Slabs/Add Slab by Click)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-7-slabs-img0007.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-7-slabs-img0007.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/slabs/#:~:text=Add%20Slab%20by%20Click"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Convert to Slab (Architecture/Slabs/Convert to Slab)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-7-slabs-img0014.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-7-slabs-img0014.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/slabs/#:~:text=Convert%20to%20Slab"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Delete Hole (Architecture/Slabs/Delete Hole)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-7-slabs-img0019.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-7-slabs-img0019.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/slabs/#:~:text=Delete%20Hole"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Straight Stair (Architecture/Straight Stair)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-8-stairs-img0035.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-8-stairs-img0035.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/stairs/#:~:text=Straight%20Stair"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Import Terrain (Architecture/Import Terrain)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-10-terrain-img0018.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-10-terrain-img0018.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/terrain/#:~:text=Import%20Terrain"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Inserting Walls (Architecture/Walls/Wall)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-11-wall-tools-img0028.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-11-wall-tools-img0028.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/wall-tools/#:~:text=Inserting%20Walls"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Door (Architecture/Doors, Windows and Openings/Door)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-12-windows-and-doors-img0002.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-12-windows-and-doors-img0002.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/windows-and-doors/#:~:text=Door"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "Window (Architecture/Doors, Windows and Openings/Window)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/11-12-windows-and-doors-img0005.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/11-12-windows-and-doors-img0005.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/windows-and-doors/#:~:text=Window"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "AEC Rectangular Grid (Architecture/ Architectural Grid/AEC Grid)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/AECgrid-icon.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/AECgrid-icon.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/aec-rectangular-grid/"
+    },
+    {
+      "section": "Architecture Tools",
+      "name": "AEC Radial Grid (Architecture/ Architectural Grid/AEC Radial Grid)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2022-03-19_16-17-54.jpg",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2022-03-19_16-17-54.jpg",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/architecture-tools/aec-radial-grid/"
+    },
+    {
+      "section": "Database Tables and Reports",
+      "name": "Insert Table (Draw/Table/Table)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2812.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2812.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/database-tables-and-reports/tables/#:~:text=Insert%20Table"
+    },
+    {
+      "section": "Groups Blocks and the Library",
+      "name": "Block Attributes (Draw/Block/Block Attributes)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2643.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2643.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/groups-blocks-and-the-library/blocks/#:~:text=Block%20Attributes"
+    },
+    {
+      "section": "Groups Blocks and the Library",
+      "name": "Creating a Block (Draw/Block/Create Block)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2666.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2666.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/groups-blocks-and-the-library/blocks/#:~:text=Creating%20a%20Block"
+    },
+    {
+      "section": "Groups Blocks and the Library",
+      "name": "Creating a Group (Format/Create Group)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2570.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2570.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/groups-blocks-and-the-library/groups/#:~:text=Creating%20a%20Group"
+    },
+    {
+      "section": "Groups Blocks and the Library",
+      "name": "Edit Selected Block (Tools/Edit Selected Block)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/2568.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/2568.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/groups-blocks-and-the-library/edit-selected-block/"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Creating a View (View/Named Views/Create View)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz4.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/zz4.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/saving-views/#:~:text=Creating%20a%20View"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Named View (View/Named Views/Named View)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz7.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/zz7.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/saving-views/#:~:text=Named%20View"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Previous View (View/Zoom/Previous View)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz10.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/zz10.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/saving-views/#:~:text=Previous%20View"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Aerial View (View/Aerial View)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz12.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/zz12.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Aerial%20View"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Panning",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz17.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Panning"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Panning",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz18.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Panning"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Zooming",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz22.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Zooming"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Zooming",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz23.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Zooming"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Zooming",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz24.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Zooming"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Zooming",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz25.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Zooming"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Zooming",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz26.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Zooming"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Zooming",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz28.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Zooming"
+    },
+    {
+      "section": "Manipulating the Display",
+      "name": "Zooming",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz29.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/manipulating-the-display/views/#:~:text=Zooming"
+    },
+    {
+      "section": "Paper Space and Printing",
+      "name": "Viewports (View/Viewports)",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/zz154.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/paper-space-and-printing/viewports/"
+    },
+    {
+      "section": "Rendering",
+      "name": "Quality Rendering",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03505.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/creating-a-rendered-view/#:~:text=Quality%20Rendering"
+    },
+    {
+      "section": "Rendering",
+      "name": "Draft Rendering",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03507.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/creating-a-rendered-view/#:~:text=Draft%20Rendering"
+    },
+    {
+      "section": "Rendering",
+      "name": "Hidden Line",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03510.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/03510.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/creating-a-rendered-view/#:~:text=Hidden%20Line"
+    },
+    {
+      "section": "Rendering",
+      "name": "Advanced Render- RenderStyles",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03511.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/creating-a-rendered-view/#:~:text=Advanced%20Render-%20RenderStyles"
+    },
+    {
+      "section": "Rendering",
+      "name": "Controlling Lights",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/18-3-lights-img0004.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Controlling%20Lights"
+    },
+    {
+      "section": "Rendering",
+      "name": "Controlling Lights",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/18-3-lights-img0005.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Controlling%20Lights"
+    },
+    {
+      "section": "Rendering",
+      "name": "Ambient Light",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03729.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/03729.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Ambient%20Light"
+    },
+    {
+      "section": "Rendering",
+      "name": "Point Light",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03731.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Point%20Light"
+    },
+    {
+      "section": "Rendering",
+      "name": "Directional Light",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03733.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Directional%20Light"
+    },
+    {
+      "section": "Rendering",
+      "name": "Headlight",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03735.png",
+      "classicUrl": "https://raw.githubusercontent.com/AlvinG-Dev/turbocad-forum-icons/main/classic/03735.png",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Headlight"
+    },
+    {
+      "section": "Rendering",
+      "name": "Spot Light",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03737.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Spot%20Light"
+    },
+    {
+      "section": "Rendering",
+      "name": "Sky Light",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/03739.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/lights/#:~:text=Sky%20Light"
+    },
+    {
+      "section": "Rendering",
+      "name": "Interactive Tone Adjustments",
+      "darkUrl": "https://help.imsidesign.com/wp-content/uploads/2026/08/3774.png",
+      "classicUrl": "",
+      "guideUrl": "https://help.imsidesign.com/docs/turbocad-2026-user-guide/rendering/render-styles/#interactive-tone-adjustments"
+    }
+  ]
+}
